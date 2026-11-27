@@ -1,0 +1,23 @@
+data/raw/
+data/processed/raw_filtered.parquet
+scratch/
+.venv*/
+venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.pytest_cache/
+
+# generated artifacts
+outputs/*.csv
+!outputs/test_predictions.csv
+!outputs/metrics.csv
+!outputs/rf_vs_baseline_ci.csv
+outputs/*.pkl
+outputs/*.joblib
+outputs/*.parquet
+outputs/*.png
+outputs/*.html
+!outputs/.gitkeep
+*.py[cod]
+.DS_Store

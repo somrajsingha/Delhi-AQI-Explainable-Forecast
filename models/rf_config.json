@@ -1,0 +1,82 @@
+{
+  "h1": {
+    "target_scale": "log",
+    "use_log": true,
+    "val_mae": 30.94865416368273,
+    "raw_val_mae": 30.973594266341397,
+    "log_val_mae": 30.94865416368273,
+    "margin_over_runner_up": 0.024940102658668195,
+    "skill_vs_best_baseline": 0.06773424122036409,
+    "beats_climatology": true,
+    "best_params": {
+      "n_estimators": 400,
+      "min_samples_leaf": 5,
+      "max_features": 0.5,
+      "max_depth": 10
+    }
+  },
+  "h2": {
+    "target_scale": "raw",
+    "use_log": false,
+    "val_mae": 39.19251250629142,
+    "raw_val_mae": 39.19251250629142,
+    "log_val_mae": 41.381640649289324,
+    "margin_over_runner_up": 2.1891281429979017,
+    "skill_vs_best_baseline": 0.10847420197096869,
+    "beats_climatology": true,
+    "best_params": {
+      "n_estimators": 200,
+      "min_samples_leaf": 10,
+      "max_features": 0.3,
+      "max_depth": null
+    }
+  },
+  "h3": {
+    "target_scale": "raw",
+    "use_log": false,
+    "val_mae": 43.46605438799499,
+    "raw_val_mae": 43.46605438799499,
+    "log_val_mae": 46.02052545915677,
+    "margin_over_runner_up": 2.5544710711617853,
+    "skill_vs_best_baseline": 0.04103999872683162,
+    "beats_climatology": true,
+    "best_params": {
+      "n_estimators": 400,
+      "min_samples_leaf": 10,
+      "max_features": 0.3,
+      "max_depth": 16
+    }
+  },
+  "h4": {
+    "target_scale": "raw",
+    "use_log": false,
+    "val_mae": 44.89800813307415,
+    "raw_val_mae": 44.89800813307415,
+    "log_val_mae": 47.32549610548317,
+    "margin_over_runner_up": 2.4274879724090184,
+    "skill_vs_best_baseline": 0.00705810278416974,
+    "beats_climatology": true,
+    "best_params": {
+      "n_estimators": 200,
+      "min_samples_leaf": 10,
+      "max_features": 0.3,
+      "max_depth": null
+    }
+  },
+  "h5": {
+    "target_scale": "raw",
+    "use_log": false,
+    "val_mae": 44.64680585061604,
+    "raw_val_mae": 44.64680585061604,
+    "log_val_mae": 47.93589879851468,
+    "margin_over_runner_up": 3.289092947898638,
+    "skill_vs_best_baseline": 0.01440600717407492,
+    "beats_climatology": true,
+    "best_params": {
+      "n_estimators": 200,
+      "min_samples_leaf": 10,
+      "max_features": 0.3,
+      "max_depth": null
+    }
+  }
+}
